@@ -1,0 +1,28 @@
+{
+  "short_name": "Trielle",
+  "name": "Trielle Cycle",
+  "description": "A private local-first menstrual cycle, symptom, mood, fertility estimate, and reminder tracker.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#d95d74",
+  "background_color": "#fff8ef",
+  "categories": ["health", "lifestyle", "productivity"]
+}
